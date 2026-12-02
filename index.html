@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora — Criação de Sites que Vendem</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFMElEQVR4nO3d23HbMBBAUTo1qP8K1YPzEyceRbL4wGN3cU4BJgks78AzlrxtAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCAj9EXvN1un6Ovucf9fh++FsxlFgcGIOpiPxKC+sziP90vkGWxHwlBTdnmsfcc/ur5w7Mt9neZ753nMu5p73vuGoDsMg4M9fScw24BqPLyVHmO1WXfx1737wSwQ/bhgVe6BKDiC1PxmVZh715zAjjAIDFTj/kTgINEgEoE4AQRoAoBOEkEqEAALrjdbp9CQGYC0IAIkJUANCICZCQADYkA2QhAYyJAJgLQgQiQhQB0IgJkIAAdiQDRCUBnIkBkAjCACBCVAAwiAkQkAAOJANEIwGAiQCQCMIEPERGFAEwkAswmAJOJADMJQAAiwCwCEIQIMIMABCICjCYAwYgAIwlAQCLAKAIQlAgwggAEJgL0JgDBiQA9CUACIkAvApCECNCDACQiArQmAMn4JCEtCUBSIkALApCYCHCVACQnAlwhAAWIAGcJQBEiwBkCUIgIcJQAFCMCHCEABYkAewlAUSLAHgJQmAjwjgAUJwL8RAAWIAK8IgCLEAGeEYCF+CQhjwRgQSLAFwFYlAiwbQKwNBFAABYnAmsTAERgYQLAtm0isCoBeOJ+v3/MvocZRGA9AvCCCLACAfiBCFCdALwhAlQmADuIAFUJwE4iQEUCcIAIUI0AHLRyBISgHgE4YdUIbJvTQDUCcJIIUIEAXCACZCcAF4kAmQlAAyJAVgLQiAiQkQA0JAIxrbwv7whAYysPW+QI8JwAdCACZCEAnYgAGQhARyJAdALQmQgQmQAMIAJEJQCDrB4BIYhJAAZaOQLb5jQQkQAMJgIiEIkATCACIhCFAEwiAiIQgQBMJAIiMJsATCYCIjCTAAQgAiIwiwAEIQIiMIMABCICIjCaAARzv98/Vg6BCIwlAEGJACMIQGAiQG8CENzqERCCvgQggZUjsG1OAz0JQBIiIAI9CEAiIiACrQlAMiIgAi0JQEIiIAKtCEBSIiACLQhAYiIgAlcJQHIiIAJXCEABIiACZwlAESIgAmcIQCEi4E+HjxKAYlaPwLY5DRwhAAWJgAjsJQBFiYAI7CEAhYmACLwjAMWJgAj8RAAWIAK8IgCLEAGeEYCFiACPBGAxIsB3ArAgEeCLACxKBNg2AViaCCAAixOBtQkAIrAwAWDbNhFYlQDw1+r/mXhFAsB/RGAdAsBTIrAGAeAlEahPAPiRCNQmALwlAnUJALuIQE0CwG4iUI8AcIgI1CIAHCYCdQgAp4hADQLAaSKQnwBwiQjkJgBcJgJ5CQBNiEBOAkAzIpCPANCUCOQiADQnAnkIAF2IQA4CQDciEJ8A0JUIxCYAdOfLRuMSAIYRgXgEgKFEIBYBYDgRiEMAmEIEYhAAphGB+QSAqURgLgFgOhGYRwAIQQTmEADCEIHxBIBQRGAsASAcERhHAAhJBMYQAMISgf4EgNBEoC8BIDwR6EcASMF3CvQhAKQiAm0JAOmIQDsCQEoi0IYAkJYIXCcApCYC1wgA6YnAeQJACSJwjgBQhggcJwCUUjkCPZ5NAB5UHqBV2MP9ugTABjCbGdyn2wkg4wZkvGdeq7SfvZ7FrwB/VBoW/qmwrz2fofvi3G63z97XuKrCkPBehll81Hs2hw1+1MX38q8n6ix+Zy4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoKHf1rYesWImgjYAAAAASUVORK5CYII=">
+<meta name="description" content="Criação de sites profissionais: lojas virtuais, sites institucionais e landing pages de alta conversão. Entrega rápida e preço justo.">
+<style>
+  /* ============================================================
+     VARIÁVEIS — troque as cores e o texto aqui em um só lugar
+     ============================================================ */
+  :root{
+    --bg:#0b0f19;
+    --bg-soft:#111827;
+    --card:#161d2f;
+    --line:rgba(255,255,255,.09);
+    --text:#eef2ff;
+    --muted:#98a2b8;
+    --brand:#6d5efc;
+    --brand-2:#22d3ee;
+    --accent:#f59e0b;
+    --radius:18px;
+    --shadow:0 18px 50px -12px rgba(0,0,0,.55);
+    --max:1140px;
+    --font:"Inter","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font);
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px;}
+
+  /* ============================================================
+     FUNDO ANIMADO — brilho suave, sem pesar no celular
+     ============================================================ */
+  .glow{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    overflow:hidden;
+  }
+  .glow span{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(90px);
+    opacity:.35;
+    will-change:transform;
+  }
+  .glow span:nth-child(1){
+    width:520px;height:520px;background:var(--brand);
+    top:-160px;left:-120px;
+    animation:drift1 18s ease-in-out infinite alternate;
+  }
+  .glow span:nth-child(2){
+    width:460px;height:460px;background:var(--brand-2);
+    top:40%;right:-180px;
+    animation:drift2 22s ease-in-out infinite alternate;
+  }
+  .glow span:nth-child(3){
+    width:420px;height:420px;background:#7c3aed;
+    bottom:-200px;left:30%;
+    animation:drift1 26s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes drift1{
+    from{transform:translate3d(0,0,0) scale(1);}
+    to{transform:translate3d(70px,50px,0) scale(1.15);}
+  }
+  @keyframes drift2{
+    from{transform:translate3d(0,0,0) scale(1.1);}
+    to{transform:translate3d(-60px,-40px,0) scale(.95);}
+  }
+
+  main,header,footer{position:relative;z-index:1;}
+
+  /* ============================================================
+     NAV
+     ============================================================ */
+  header{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(11,15,25,.72);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease,background .3s ease;
+  }
+  header.scrolled{
+    border-bottom-color:var(--line);
+    background:rgba(11,15,25,.9);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:70px;
+  }
+  .logo{font-weight:800;font-size:1.05rem;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;}
+  .logo i{
+    width:28px;height:28px;display:inline-block;
+    background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFGElEQVR4nO3cW07kSBBAUTOskpWwBlbCKhHzMepRd3VV4Uc+IiLPWQBOZwZXRsLeNgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqOxl9AXf376+R19zj4/P1+F7wVwRZ3H0HA67WMTNfkQMassyiyPmsPsFsmz2LRGoKds89p7Df3r+8Gyb/bvMa+e+jGfae81dA5Dd+9vXd8ah4W+Zz7Hn2rsFIPOG36p0Lytyfo91CUDFDa94T+TRa/78CXCACFCNABwkArk4r+cE4ARDRRUCcJIIUIEAXCACZCcAF4kAmQlAAyJAVgLQiP8aJCMBaEwEyEQAOhABshCATkSADASgIxEgOgHoTASITAAGEAGiEoBBRICIBGAgESAaARhMBIhEACYQAaIQgElEgAgEYCLvDzCbAAQgAswiAEGIADMIQCAiwGgCEIwIMJIABCQCjCIAQYkAIwhAYCJAbwIQnAjQkwAkIAL0IgBJiAA9CEAiIkBrApCMCNCSACTkJSJaEYDERICrBCA5EXju4/P1ZfYaIhOAAkSAswSgCBHgDAEoRAQ4SgCKEQGOEICCRIC9BKAoEWAPAShMBPiJABQnAjwjAAsQAR4RgEWIAPcIwEK8RMQtAViQCPCLACxKBNg2AViaCCAAixOBtQkAIrAwAWDbNhFYlQDcsepXZERgPQLwgAiwAgF4QgSoTgB+IAJUJgA7iABVCcBOIkBFAnCACFCNABwkAlQiACeIAFUIwEkrR0AI6hCAC1aNwLZ5GqhCAC4SATITgAZEgKwEoBERICMBaEgEyEYAGhMBMhGADkSALASgExEgAwHoSASITgA6EwEiE4ABRICoBGAQESAiARjo4/P1ZdUQiEBMAjCBCBCFAEyycgSEIA4BmGjVCGybp4EoBGAyEWAmAQhABJhFAIIQAWYQgEBEgNEEIBgRYCQBCEgEGEUAghIBRhCAwESA3gQgOBGgJwFIQAToRQCSEAF6EIBERIDWBCAZEaAlAUhIBGhFAJJaPQJC0IYAJLZyBLbN00ALApCcCIjAFQJQgAiIwFkCUIQIiMAZAlCICIjAUQJQjAiIwBECUJAIiMBeAlCUCIjAHgJQmAiIwE8EoDgREIFnBGABq0eAxwRgESLAPQKwEBHglgAsRgT4nQAsSAT4RQAWJQJsmwAsTQQQgMV9fL6+CMG6BIBt2zwNrEoA+J8IrEcA+IMIrEUA+IsIrEMAuEsE1iAAPCQC9QkAT4lAbQLAj0SgLgFgFxGoSQDYTQTqEQAOEYFaBIDDRKAOAeAUEahBADhNBPITAC4RgdwEgMtEIC8BoAkRyEkAaEYE8hEAmhKBXASA5kQgDwGgCxHIQQDoRgTiEwC68tnx2ASAIUQgJgFgGBGIRwAYSgRiEQCGE4E4BIApRCAGAWAaEZhPAJhKBOYSAKYTgXkEgBBEYA4BIAwRGE8ACEUExhIAwhGBcQSAkERgDAEgLBHoTwAITQT6EgDCE4F+BIAURKAPASANEWhPAEjFJ8baEgBSEoE2BIC0ROA6ASA1EbhGAEhPBM4TAEoQgXMEgDJE4DgBoBQROKZLADIfQua185+KZ9jrnjwBUFLFCPTQLQAZDyDjmnmsynn2vI/uG/T+9vXd+xotVBkW7ssyh7d6z+WwoY96AH7x1xJ1Dm+ZSwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaOFfgWsZ1lW3OqQAAAAASUVORK5CYII=) center/contain no-repeat;
+  }
+  .nav nav{display:flex;gap:28px;font-size:.92rem;color:var(--muted);}
+  .nav nav a{transition:color .22s ease;}
+  .nav nav a:hover{color:var(--text);}
+  @media(max-width:760px){.nav nav{display:none;}}
+
+  /* ============================================================
+     BOTÕES — hover que NÃO quebra (sem "pular" o layout)
+     ============================================================ */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:14px 26px;
+    border-radius:999px;
+    font-weight:650;
+    font-size:.95rem;
+    border:1px solid transparent;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    color:#fff;
+    background:linear-gradient(135deg,var(--brand),#8b5cf6);
+    box-shadow:0 10px 30px -10px rgba(109,94,252,.8);
+    transition:transform .28s cubic-bezier(.22,1,.36,1),
+               box-shadow .28s ease,
+               filter .28s ease;
+    will-change:transform;
+  }
+  .btn::after{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.35),transparent 70%);
+    transform:translateX(-120%);
+    transition:transform .6s ease;
+  }
+  .btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 40px -12px rgba(109,94,252,1);
+    filter:saturate(1.15);
+  }
+  .btn:hover::after{transform:translateX(120%);}
+  .btn:active{transform:translateY(-1px) scale(.99);}
+  .btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;}
+
+  .btn.ghost{
+    background:transparent;
+    border-color:var(--line);
+    color:var(--text);
+    box-shadow:none;
+  }
+  .btn.ghost:hover{
+    border-color:var(--brand);
+    background:rgba(109,94,252,.1);
+    transform:translateY(-3px);
+    box-shadow:0 14px 30px -16px rgba(109,94,252,.7);
+  }
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero{padding:96px 0 84px;}
+  .tag{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:.8rem;font-weight:600;
+    padding:7px 14px;border-radius:999px;
+    background:rgba(109,94,252,.14);
+    border:1px solid rgba(109,94,252,.35);
+    color:#c7c2ff;
+    margin-bottom:26px;
+  }
+  .tag .dot{
+    width:7px;height:7px;border-radius:50%;background:var(--brand-2);
+    animation:pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse{
+    0%,100%{opacity:1;transform:scale(1);}
+    50%{opacity:.4;transform:scale(.75);}
+  }
+  h1{
+    font-size:clamp(2.1rem,5.4vw,3.7rem);
+    line-height:1.08;
+    letter-spacing:-.035em;
+    font-weight:800;
+    margin:0 0 22px;
+    max-width:15ch;
+  }
+  h1 .grad{
+    background:linear-gradient(100deg,var(--brand-2),var(--brand) 55%,#c084fc);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+  .lead{
+    font-size:clamp(1rem,2.1vw,1.16rem);
+    color:var(--muted);
+    max-width:56ch;
+    margin:0 0 36px;
+  }
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px;}
+
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:18px;max-width:640px;
+  }
+  .stats div{
+    padding:18px 20px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:rgba(255,255,255,.025);
+  }
+  .stats b{display:block;font-size:1.5rem;font-weight:800;letter-spacing:-.03em;}
+  .stats small{color:var(--muted);font-size:.8rem;}
+  @media(max-width:600px){.stats{grid-template-columns:1fr;gap:12px;}}
+
+  /* ============================================================
+     SEÇÕES
+     ============================================================ */
+  section{padding:84px 0;}
+  .sec-head{max-width:640px;margin-bottom:52px;}
+  .eyebrow{
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--brand-2);margin:0 0 14px;
+  }
+  h2{
+    font-size:clamp(1.6rem,3.6vw,2.4rem);
+    line-height:1.15;letter-spacing:-.03em;font-weight:800;
+    margin:0 0 16px;
+  }
+  .sec-head p{color:var(--muted);margin:0;font-size:1.02rem;}
+
+  /* ---------- Serviços ---------- */
+  .grid{display:grid;gap:22px;}
+  .grid.three{grid-template-columns:repeat(3,1fr);}
+  @media(max-width:940px){.grid.three{grid-template-columns:1fr;}}
+
+  .card{
+    padding:32px 28px;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+    transition:transform .35s cubic-bezier(.22,1,.36,1),
+               border-color .35s ease,
+               background .35s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;inset:-1px;
+    background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(109,94,252,.18),transparent 62%);
+    opacity:0;transition:opacity .35s ease;pointer-events:none;
+  }
+  .card:hover{
+    transform:translateY(-6px);
+    border-color:rgba(109,94,252,.5);
+    background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+  }
+  .card:hover::before{opacity:1;}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;
+    display:grid;place-items:center;
+    background:rgba(109,94,252,.16);
+    border:1px solid rgba(109,94,252,.35);
+    font-size:1.35rem;margin-bottom:20px;
+  }
+  .card h3{margin:0 0 10px;font-size:1.14rem;letter-spacing:-.02em;}
+  .card p{margin:0;color:var(--muted);font-size:.94rem;}
+  .card ul{margin:16px 0 0;padding:0;list-style:none;font-size:.9rem;color:var(--muted);}
+  .card ul li{padding-left:22px;position:relative;margin-bottom:7px;}
+  .card ul li::before{
+    content:"";position:absolute;left:0;top:.55em;
+    width:11px;height:6px;
+    border-left:2px solid var(--brand-2);
+    border-bottom:2px solid var(--brand-2);
+    transform:rotate(-45deg);
+  }
+
+  /* ---------- Planos ---------- */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start;}
+  @media(max-width:940px){.plans{grid-template-columns:1fr;}}
+  .plan{
+    padding:34px 28px;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    background:var(--card);
+    transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s ease,box-shadow .35s ease;
+  }
+  .plan:hover{transform:translateY(-6px);border-color:rgba(109,94,252,.45);box-shadow:var(--shadow);}
+  .plan.destaque{
+    border-color:rgba(109,94,252,.6);
+    background:linear-gradient(180deg,rgba(109,94,252,.14),rgba(22,29,47,.9));
+    position:relative;
+  }
+  .plan.destaque::after{
+    content:"MAIS ESCOLHIDO";
+    position:absolute;top:-11px;left:28px;
+    font-size:.66rem;font-weight:800;letter-spacing:.12em;
+    padding:5px 12px;border-radius:999px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;
+  }
+  .plan h3{margin:0 0 6px;font-size:1.1rem;}
+  .plan .desc{color:var(--muted);font-size:.88rem;margin:0 0 22px;min-height:40px;}
+  .price{font-size:2.1rem;font-weight:800;letter-spacing:-.04em;line-height:1;}
+  .price span{font-size:.82rem;font-weight:500;color:var(--muted);letter-spacing:0;}
+  .plan ul{margin:24px 0;padding:0;list-style:none;font-size:.9rem;color:var(--muted);}
+  .plan ul li{padding-left:22px;position:relative;margin-bottom:9px;}
+  .plan ul li::before{
+    content:"";position:absolute;left:0;top:.55em;
+    width:11px;height:6px;
+    border-left:2px solid var(--brand-2);
+    border-bottom:2px solid var(--brand-2);
+    transform:rotate(-45deg);
+  }
+  .plan .btn{width:100%;}
+
+  /* ---------- Portfólio ---------- */
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media(max-width:940px){.works{grid-template-columns:1fr;}}
+  .work{
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    background:var(--card);transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s ease;
+  }
+  .work:hover{transform:translateY(-6px);border-color:rgba(109,94,252,.45);}
+  .work .thumb{
+    aspect-ratio:16/10;
+    background:linear-gradient(135deg,#1e2740,#2a1f4d);
+    position:relative;overflow:hidden;
+    display:grid;place-items:center;
+  }
+  .work .thumb .mock{
+    width:78%;height:70%;
+    border-radius:10px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.12);
+    padding:10px;
+    transition:transform .5s cubic-bezier(.22,1,.36,1);
+  }
+  .work:hover .thumb .mock{transform:scale(1.06) translateY(-4px);}
+  .mock i{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.16);margin-bottom:8px;}
+  .mock i:nth-child(1){width:52%;background:rgba(109,94,252,.7);}
+  .mock i:nth-child(2){width:86%;}
+  .mock i:nth-child(3){width:70%;}
+  .mock i:nth-child(4){width:40%;}
+  .work .body{padding:22px 22px 26px;}
+  .work .kind{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-2);}
+  .work h3{margin:9px 0 8px;font-size:1.05rem;}
+  .work p{margin:0;color:var(--muted);font-size:.88rem;}
+
+  /* ---------- Processo ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s;}
+  @media(max-width:940px){.steps{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr;}}
+  .step{
+    padding:26px 22px;
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:rgba(255,255,255,.025);
+    transition:border-color .3s ease,transform .35s cubic-bezier(.22,1,.36,1);
+  }
+  .step:hover{border-color:rgba(34,211,238,.45);transform:translateY(-4px);}
+  .step .num{
+    counter-increment:s;
+    font-size:.78rem;font-weight:800;
+    width:32px;height:32px;border-radius:10px;
+    display:grid;place-items:center;
+    background:rgba(34,211,238,.14);
+    border:1px solid rgba(34,211,238,.35);
+    color:var(--brand-2);margin-bottom:16px;
+  }
+  .step .num::before{content:"0" counter(s);}
+  .step h3{margin:0 0 8px;font-size:1rem;}
+  .step p{margin:0;color:var(--muted);font-size:.88rem;}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:760px;margin:0 auto;}
+  details{
+    border:1px solid var(--line);border-radius:14px;
+    padding:0 22px;margin-bottom:12px;
+    background:rgba(255,255,255,.025);
+    transition:border-color .3s ease,background .3s ease;
+  }
+  details[open]{border-color:rgba(109,94,252,.45);background:rgba(109,94,252,.06);}
+  summary{
+    cursor:pointer;list-style:none;
+    padding:19px 0;font-weight:650;font-size:.98rem;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"";flex:0 0 auto;
+    width:9px;height:9px;
+    border-right:2px solid var(--brand-2);
+    border-bottom:2px solid var(--brand-2);
+    transform:rotate(45deg);transition:transform .3s ease;
+  }
+  details[open] summary::after{transform:rotate(-135deg);}
+  details p{margin:0 0 20px;color:var(--muted);font-size:.92rem;}
+
+  /* ---------- CTA final ---------- */
+  .cta{
+    border:1px solid rgba(109,94,252,.4);
+    border-radius:26px;
+    padding:60px 40px;
+    text-align:center;
+    background:linear-gradient(160deg,rgba(109,94,252,.18),rgba(34,211,238,.08));
+    position:relative;overflow:hidden;
+  }
+  .cta h2{max-width:18ch;margin:0 auto 16px;}
+  .cta p{color:var(--muted);max-width:50ch;margin:0 auto 32px;}
+  @media(max-width:600px){.cta{padding:44px 22px;}}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line);padding:40px 0;margin-top:40px;}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.87rem;color:var(--muted);}
+  .foot a:hover{color:var(--text);}
+
+  /* ============================================================
+     REVELAÇÃO NO SCROLL — o "movimento fluido"
+     ============================================================ */
+  .reveal{
+    opacity:0;
+    transform:translateY(26px);
+    transition:opacity .8s cubic-bezier(.22,1,.36,1),
+               transform .8s cubic-bezier(.22,1,.36,1);
+    will-change:opacity,transform;
+  }
+  .reveal.show{opacity:1;transform:none;}
+  .reveal.d1{transition-delay:.08s;}
+  .reveal.d2{transition-delay:.16s;}
+  .reveal.d3{transition-delay:.24s;}
+
+  /* ============================================================
+     BARRA DE PROGRESSO
+     ============================================================ */
+  .progress{
+    position:fixed;top:0;left:0;height:2px;width:0;z-index:60;
+    background:linear-gradient(90deg,var(--brand),var(--brand-2));
+    transition:width .1s linear;
+  }
+
+  /* ---------- WhatsApp flutuante ---------- */
+  .wa{
+    position:fixed;right:22px;bottom:22px;z-index:55;
+    width:56px;height:56px;border-radius:50%;
+    display:grid;place-items:center;
+    background:#25d366;
+    box-shadow:0 12px 30px -8px rgba(37,211,102,.75);
+    transition:transform .3s cubic-bezier(.22,1,.36,1);
+  }
+  .wa:hover{transform:translateY(-4px) scale(1.06);}
+  .wa svg{width:28px;height:28px;fill:#fff;}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition-duration:.01ms !important;}
+    .reveal{opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header id="topbar">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><i></i> Nexora</a>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#planos">Preços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="btn" style="padding:11px 22px;font-size:.88rem;">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag reveal"><span class="dot"></span> Disponível para novos projetos</span>
+      <h1 class="reveal d1">Sites que <span class="grad">vendem</span> e informam — feitos do jeito certo.</h1>
+      <p class="lead reveal d2">
+        Crio lojas virtuais, sites institucionais e landing pages de alta conversão.
+        Design moderno, animações fluidas, carregamento rápido e pronto para o seu cliente
+        comprar ou entrar em contato em dois toques.
+      </p>
+      <div class="hero-cta reveal d2">
+        <a href="#contato" class="btn">Quero meu site →</a>
+        <a href="#portfolio" class="btn ghost">Ver exemplos</a>
+      </div>
+      <div class="stats reveal d3">
+        <div><b>Novo</b><small>aceitando os primeiros projetos</small></div>
+        <div><b>7 dias</b><small>média de entrega</small></div>
+        <div><b>100%</b><small>responsivo e rápido</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVIÇOS ================= -->
+  <section id="servicos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">O que eu faço</p>
+        <h2>Todo tipo de site, com a estratégia certa para o seu objetivo</h2>
+        <p>Cada projeto começa entendendo o que você precisa: vender, informar, captar contato ou apresentar sua marca.</p>
+      </div>
+      <div class="grid three">
+        <article class="card tilt reveal">
+          <div class="ico">🛒</div>
+          <h3>Loja virtual / Venda de produto</h3>
+          <p>Vitrine completa para vender seus produtos, com catálogo e carrinho.</p>
+          <ul>
+            <li>Catálogo com fotos, preço e variações</li>
+            <li>Carrinho e finalização de compra</li>
+            <li>Pedido cai direto no seu WhatsApp</li>
+          </ul>
+        </article>
+        <article class="card tilt reveal d1">
+          <div class="ico">🏢</div>
+          <h3>Site institucional / Informação</h3>
+          <p>Para apresentar sua empresa, clínica, escritório ou projeto com credibilidade.</p>
+          <ul>
+            <li>Home, sobre, serviços e contato</li>
+            <li>Blog ou área de notícias</li>
+            <li>Formulário que envia direto no seu e-mail</li>
+            <li>Google Maps e redes sociais integrados</li>
+          </ul>
+        </article>
+        <article class="card tilt reveal d2">
+          <div class="ico">🎯</div>
+          <h3>Landing page de conversão</h3>
+          <p>Uma página só, focada em fazer o visitante tomar uma ação agora.</p>
+          <ul>
+            <li>Copy persuasiva e prova social</li>
+            <li>Botões de ação bem posicionados</li>
+            <li>Integração com WhatsApp e formulário</li>
+            <li>Preparado para anúncios (Meta e Google)</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PLANOS ================= -->
+  <section id="planos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Preços</p>
+        <h2>Planos claros, sem surpresa no final</h2>
+        <p>Valores de referência — o orçamento final depende do tamanho do projeto. Ajuste os números conforme quiser.</p>
+      </div>
+      <div class="plans">
+
+        <article class="plan reveal">
+          <h3>Essencial</h3>
+          <p class="desc">Ideal para começar a existir na internet com um site bonito e profissional.</p>
+          <div class="price">R$ 890 <span>a partir de</span></div>
+          <ul>
+            <li>Landing page de 1 página</li>
+            <li>Design responsivo (celular, tablet, PC)</li>
+            <li>Formulário de contato</li>
+            <li>Botão direto para WhatsApp</li>
+            <li>Entrega em até 5 dias</li>
+          </ul>
+          <a href="#contato" class="btn ghost">Escolher Essencial</a>
+        </article>
+
+        <article class="plan destaque reveal d1">
+          <h3>Profissional</h3>
+          <p class="desc">Para quem precisa apresentar serviços e vender de verdade pela internet.</p>
+          <div class="price">R$ 1.890 <span>a partir de</span></div>
+          <ul>
+            <li>Site de até 5 páginas</li>
+            <li>Animações e transições fluidas</li>
+            <li>Otimização para o Google (SEO básico)</li>
+            <li>Integração com redes sociais e Maps</li>
+            <li>Ajuda para publicar o site</li>
+            <li>Entrega em até 10 dias</li>
+          </ul>
+          <a href="#contato" class="btn">Quero o Profissional</a>
+        </article>
+
+        <article class="plan reveal d2">
+          <h3>Loja Virtual</h3>
+          <p class="desc">Catálogo completo com carrinho e pagamento para vender seus produtos online.</p>
+          <div class="price">R$ 2.990 <span>a partir de</span></div>
+          <ul>
+            <li>Catálogo de produtos ilimitado</li>
+            <li>Carrinho e checkout</li>
+            <li>Entrega em até 15 dias</li>
+          </ul>
+          <a href="#contato" class="btn ghost">Escolher Loja Virtual</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PORTFÓLIO ================= -->
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Portfólio</p>
+        <h2>Meu primeiro projeto</h2>
+        <p>Estou começando agora, então mostro aqui o que já construí de verdade — sem inventar cliente.</p>
+      </div>
+      <div class="works">
+        <article class="work reveal">
+          <div class="thumb"><div class="mock"><i></i><i></i><i></i><i></i></div></div>
+          <div class="body">
+            <span class="kind">Loja virtual — projeto próprio</span>
+            <h3>Loja completa com catálogo e carrinho</h3>
+            <p>
+              Loja que desenvolvi do zero: catálogo com fotos e preços, página de
+              detalhes de cada produto com galeria, carrinho com quantidade e
+              subtotal, e layout que funciona no celular.
+            </p>
+            <p><a href="loja/index.html" style="color:inherit;font-weight:600;text-decoration:underline;">Ver o projeto →</a></p>
+          </div>
+        </article>
+
+        <article class="work reveal d1">
+          <div class="thumb"><div class="mock"><i></i><i></i><i></i><i></i></div></div>
+          <div class="body">
+            <span class="kind">Seu projeto aqui</span>
+            <h3>O próximo pode ser o seu</h3>
+            <p>
+              Estou aceitando os primeiros projetos com preço de entrada e
+              atenção de quem está começando a conquistar clientes.
+            </p>
+          </div>
+        </article>
+
+        <article class="work reveal d2">
+          <div class="thumb"><div class="mock"><i></i><i></i><i></i><i></i></div></div>
+          <div class="body">
+            <span class="kind">Em breve</span>
+            <h3>Próximos trabalhos</h3>
+            <p>
+              Este espaço fica reservado para os projetos que estão por vir.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESSO ================= -->
+  <section id="processo">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Simples para você, do começo ao fim</h2>
+        <p>Você me diz o que precisa e eu cuido da parte técnica.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="num"></div>
+          <h3>Conversa inicial</h3>
+          <p>Você conta o objetivo do site e eu sugiro a melhor estrutura e o orçamento.</p>
+        </article>
+        <article class="step reveal d1">
+          <div class="num"></div>
+          <h3>Design e aprovação</h3>
+          <p>Monto a primeira versão visual e você aprova ou pede ajustes — sem custo extra.</p>
+        </article>
+        <article class="step reveal d2">
+          <div class="num"></div>
+          <h3>Desenvolvimento</h3>
+          <p>Construo o site, testo em celular e computador e deixo tudo rápido e responsivo.</p>
+        </article>
+        <article class="step reveal d3">
+          <div class="num"></div>
+          <h3>Publicação</h3>
+          <p>Coloco no ar com seu domínio, ensino a mexer e fico disponível para suporte.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Perguntas que todo cliente faz</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>Quanto tempo leva para ficar pronto?</summary>
+          <p>Uma landing page costuma ficar pronta em até 5 dias úteis. Sites com mais páginas levam de 10 a 15 dias, dependendo da entrega dos textos e imagens.</p>
+        </details>
+        <details class="reveal">
+          <summary>Preciso entender de tecnologia?</summary>
+          <p>Não. Eu cuido do domínio, da hospedagem e da publicação. No final, te mostro como atualizar o conteúdo e você pode me chamar sempre que precisar.</p>
+        </details>
+        <details class="reveal">
+          <summary>O site funciona bem no celular?</summary>
+          <p>Sim, todos os projetos são responsivos: ficam perfeitos no celular, no tablet e no computador, que é de onde vem a maior parte dos acessos hoje.</p>
+        </details>
+        <details class="reveal">
+          <summary>Posso vender direto pelo site?</summary>
+          <p>Pode. Monto o catálogo e o carrinho, e o pedido pode chegar direto no seu WhatsApp. Para receber pagamento pelo site, conecto uma plataforma de pagamento — combinamos qual na conversa.</p>
+        </details>
+        <details class="reveal">
+          <summary>E depois que o site estiver no ar?</summary>
+          <p>Você tem 30 dias de suporte gratuito para ajustes. Depois disso, posso continuar cuidando das atualizações com um plano mensal, se você quiser.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL ================= -->
+  <section id="contato">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>Vamos colocar o seu site no ar?</h2>
+        <p>Me conta o que você precisa — vender produtos, apresentar sua empresa ou captar clientes. Respondo com a proposta em até 24 horas.</p>
+        <div class="hero-cta" style="justify-content:center;margin-bottom:0;">
+          <!-- WHATSAPP: quando tiver o número, descomente a linha abaixo e troque
+               5511999999999 por 55 + DDD + número (ex.: 5511987654321).
+               Depois descomente também o botão flutuante no fim do arquivo.
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20meu%20site." class="btn" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          -->
+          <a href="mailto:nexora.admin00@gmail.com" class="btn">Enviar e-mail</a>
+          <a href="#planos" class="btn ghost">Ver preços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="ano"></span> Nexora — Criação de sites</span>
+    <span>
+      <a href="#top">Voltar ao topo</a> ·
+      <a href="mailto:nexora.admin00@gmail.com">nexora.admin00@gmail.com</a>
+    </span>
+  </div>
+</footer>
+
+<!-- <a class="wa" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20meu%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.2 5.07 4.49.71.3 1.26.48 1.69.62.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.38 9.38 0 0 1-1.44-5.01c0-5.18 4.22-9.4 9.42-9.4a9.35 9.35 0 0 1 6.65 2.76 9.33 9.33 0 0 1 2.75 6.65c0 5.19-4.22 9.41-9.41 9.41M20.5 3.49A11.75 11.75 0 0 0 12.05 0C5.55 0 .26 5.28.26 11.78c0 2.08.54 4.1 1.58 5.89L.16 24l6.47-1.7a11.74 11.74 0 0 0 5.42 1.38h.01c6.5 0 11.79-5.29 11.79-11.79 0-3.15-1.23-6.11-3.45-8.34"/></svg>
+</a> -->
+
+<script>
+(function(){
+  "use strict";
+
+  /* Ano automático no rodapé */
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  /* Barra de navegação com fundo ao rolar */
+  var header = document.getElementById('topbar');
+  var bar = document.getElementById('progress');
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    header.classList.toggle('scrolled', y > 12);
+
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Revelação suave conforme a seção entra na tela */
+  var revealables = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){
+          e.target.classList.add('show');
+          obs.unobserve(e.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealables.forEach(function(el){ obs.observe(el); });
+  } else {
+    revealables.forEach(function(el){ el.classList.add('show'); });
+  }
+
+  /* Brilho que segue o mouse nos cards.
+     Usa requestAnimationFrame para não travar o hover. */
+  var cards = document.querySelectorAll('.tilt, .plan, .work');
+  var pendente = false;
+
+  cards.forEach(function(card){
+    card.addEventListener('mousemove', function(ev){
+      if (pendente) return;
+      pendente = true;
+      var r = card.getBoundingClientRect();
+      var x = ev.clientX - r.left;
+      var y = ev.clientY - r.top;
+      requestAnimationFrame(function(){
+        card.style.setProperty('--mx', x + 'px');
+        card.style.setProperty('--my', y + 'px');
+        pendente = false;
+      });
+    }, {passive:true});
+  });
+
+  /* Rolagem suave dos links internos */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(ev){
+      var id = a.getAttribute('href');
+      if (id === '#' || id.length < 2) return;
+      var alvo = document.querySelector(id);
+      if (!alvo) return;
+      ev.preventDefault();
+      var topo = alvo.getBoundingClientRect().top + window.scrollY - 78;
+      window.scrollTo({top:topo, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>Pode. Monto o catálogo e o carrinho, e o pedido chega direto no seu WhatsApp. Para receber pagamento pelo site, conecto uma plataforma de pagamento — combinamos qual na conversa.
